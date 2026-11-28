@@ -37,7 +37,7 @@ El proyecto migra datos de la base AdventureWorks2022 a un modelo dimensional (`
 ## Estructura del repositorio
 
 ```
-sql/
+SQL/
   01_creacion_dw_ventas.sql       Crea la base destino y el modelo base
   02_migracion_clientes.sql       Migra clientes
   03_migracion_productos.sql      Migra productos
@@ -45,14 +45,14 @@ sql/
   05_ampliacion_modelo.sql        Agrega perfil del cliente, promociones, motivos y canal
   06_validacion_migracion.sql     Compara origen vs destino y detecta inconsistencias
   07_exportar_datasets.sql        Genera los datasets para Python
-notebook/
+NOTEBOOK/
   08_analisis_clientes.ipynb      Limpieza, estadística descriptiva y visualización
 ```
 
 ## Cómo reproducir el proyecto
 
 1. Restaurar `AdventureWorks2022.bak` en SQL Server.
-2. Ejecutar los scripts de la carpeta `sql/` en orden, del 01 al 06.
+2. Ejecutar los scripts de la carpeta `SQL/` en orden, del 01 al 06.
 3. Ejecutar el script 07 y guardar cada resultado como CSV: `ventas_detalle.csv` y `motivos_compra.csv`.
 4. Abrir el notebook en Google Colab, subir los dos CSV y ejecutar todas las celdas.
 
